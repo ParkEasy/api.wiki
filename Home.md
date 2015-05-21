@@ -1,1 +1,1 @@
-* API Docs
+* [API Docs](https://github.com/ParkEasy/api/wiki/API-Docs)
