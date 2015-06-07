@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /v1/closest
+  /closest
 
 * **Method:**
   
