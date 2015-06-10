@@ -1,6 +1,6 @@
 **Closest**
 ----
-  Gibt die günstigsten Parkmöglichkeiten im Radius *radius* zurück
+  Gibt die günstigsten Parkmöglichkeiten zurück
 
 * **URL**
 
@@ -14,12 +14,12 @@
 
    **Required:**
  
-   `lat=[float]`
-   `lon=[float]`
+   `lat=[double]`
+   `lon=[double]`
 
    **Optional:**
  
-   `radius=[integer]`
+   `speed=[double]`
    `hours=[integer]`
 
 * **Success Response:**
@@ -47,4 +47,4 @@
 
 * **Notes:**
 
-  Radius-Parameter is set to meters!
+  Speed is meters per seconds!
