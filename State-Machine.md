@@ -1,7 +1,7 @@
-* driving
+### driving
 
 Displays all parking options in location
 
-* parking
+### parking
 
 Detailed info about parking option on location
