@@ -24,22 +24,22 @@
 
 * **Success Response:**
   
-  <_What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!_>
+  Returns a state machine response either for state __parking__ or __driving__
 
   * **Code:** 200 <br />
-    **Content:** `{"state":"parking","distance":0.0,"parking":{"id":"P2.09","name":"P2.09","price":1.3,"type":2,"redpoint":null,"description":"Einfahrt: Frangenheimerstr., Ausfahrt : Frangenheimerstr."}}` oder `{"state":"driving","radius":400.0,"parking":[{"id":"P2.36","name":"P2.36","price":1.3,"type":2,"coord":[50.9346708,6.9136834]},{"id":"563","name":"Geibelstr. 29","price":0.5,"type":1,"coord":[50.930311921132862,6.9170574515418464]},{"id":"P2.22","name":"P2.22","price":1.3,"type":2,"coord":[50.933695,6.9190478]},{"id":"P2.14","name":"P2.14","price":1.3,"type":2,"coord":[50.9332944,6.9192939]},{"id":"P2.09","name":"P2.09","price":1.3,"type":2,"coord":[50.9330011,6.9200684]}]}`
+    **Content:** `{"state":"parking","distance":0.0,"parking":{"id":"P2.09","name":"P2.09","price":1.3,"type":2,"redpoint":null,"description":"Einfahrt: Frangenheimerstr., Ausfahrt : Frangenheimerstr."}}` 
+ 
+OR
+
+  * **Code:** 200 <br/>
+    **Content:** `{"state":"driving","radius":400.0,"parking":[{"id":"P2.36","name":"P2.36","price":1.3,"type":2,"coord":[50.9346708,6.9136834]},{"id":"563","name":"Geibelstr. 29","price":0.5,"type":1,"coord":[50.930311921132862,6.9170574515418464]},{"id":"P2.22","name":"P2.22","price":1.3,"type":2,"coord":[50.933695,6.9190478]},{"id":"P2.14","name":"P2.14","price":1.3,"type":2,"coord":[50.9332944,6.9192939]},{"id":"P2.09","name":"P2.09","price":1.3,"type":2,"coord":[50.9330011,6.9200684]}]}`
  
 * **Error Response:**
 
-  <_Most endpoints will have many ways they can fail. From unauthorized access, to wrongful parameters etc. All of those should be liste d here. It might seem repetitive, but it helps prevent assumptions from being made where they should be._>
+  In case no `lat`or `lon`parameters are submitted, the endpoint will error with a 400.
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 422 UNPROCESSABLE ENTRY <br />
-    **Content:** `{ error : "Email Invalid" }`
+  * **Code:** 400 BAD REQUEST <br />
+    **Content:** `{"error":"either 'lat' or 'lon' not defined as parameters"}`
 
 * **Sample Call:**
 
