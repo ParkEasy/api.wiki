@@ -1,10 +1,10 @@
-**Closest**
+**Search**
 ----
   Gibt die günstigsten Parkmöglichkeiten zurück
 
 * **URL**
 
-  /closest
+  /search
 
 * **Method:**
   
