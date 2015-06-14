@@ -22,3 +22,8 @@
     }
 }
 ```
+
+* Tiered kann Sachen wie 0-30 Minuten: 1€, 31-60 Minuten: 2€, dann 5€
+* SpecialHours kann Nachttarife usw abfangen
+* PerHour kann "pro angefangene Stunde" oder durch das Timing auch "pro angefangene 20 Minuten"
+* FullDay ist der Tagestarif
